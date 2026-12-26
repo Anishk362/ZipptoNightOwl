@@ -1,0 +1,813 @@
+{
+ "n": {
+  "free_delivery": 21098,
+  "control": 20902
+ },
+ "srm_p": 0.33887923920748797,
+ "balance": [
+  {
+   "metric": "pre_orders",
+   "free": 3.40757417764717,
+   "control": 3.4141230504257964,
+   "smd": -0.002149467801319628,
+   "p": 0.8256813902954211
+  },
+  {
+   "metric": "pre_gmv",
+   "free": 1961.7794449710875,
+   "control": 1972.910631996938,
+   "smd": -0.006073728251828266,
+   "p": 0.5337231001392788
+  },
+  {
+   "metric": "pre_cm",
+   "free": 331.3982208455778,
+   "control": 333.56922748062385,
+   "smd": -0.006823269275550442,
+   "p": 0.484470544904155
+  },
+  {
+   "metric": "tenure",
+   "free": 253.61716750402883,
+   "control": 256.56879724428285,
+   "smd": -0.02554993072266113,
+   "p": 0.008847049709197698
+  }
+ ],
+ "city_balance_p": 0.49248947810412347,
+ "outcomes": [
+  {
+   "metric": "CM per assigned user (primary)",
+   "free": 364.3706256043227,
+   "control": 371.8356554683762,
+   "diff": -7.46502986405352,
+   "lo": -13.730266671377413,
+   "hi": -1.348624895980016,
+   "p": 0.020352544308028533
+  },
+  {
+   "metric": "Night conversion",
+   "free": 0.21528106929566784,
+   "control": 0.2117500717634676,
+   "diff": 0.0035309975322002363,
+   "lo": -0.003933740430029688,
+   "hi": 0.011090186757717963,
+   "p": 0.3772780318304536,
+   "p_holm": 0.8255100917708289
+  },
+  {
+   "metric": "Night orders per user",
+   "free": 0.74670584889563,
+   "control": 0.6501291742416994,
+   "diff": 0.0965766746539306,
+   "lo": 0.06728931064974944,
+   "hi": 0.12457666617755542,
+   "p": 1.6609750493178342e-10,
+   "p_holm": 9.965850295907004e-10
+  },
+  {
+   "metric": "Day orders per user",
+   "free": 3.4539292823964356,
+   "control": 3.421299397186872,
+   "diff": 0.03262988520956345,
+   "lo": -0.0262833517580732,
+   "hi": 0.08939696512120864,
+   "p": 0.2751700305902763,
+   "p_holm": 0.8255100917708289
+  },
+  {
+   "metric": "All orders per user",
+   "free": 4.200635131292065,
+   "control": 4.071428571428571,
+   "diff": 0.12920655986349416,
+   "lo": 0.06241494656042357,
+   "hi": 0.19304778034213682,
+   "p": 0.00011548372926808859,
+   "p_holm": 0.000577418646340443
+  },
+  {
+   "metric": "Night CM per user",
+   "free": 27.821053189875816,
+   "control": 40.298439871782605,
+   "diff": -12.47738668190679,
+   "lo": -14.134328551295559,
+   "hi": -10.858334650521751,
+   "p": 5.502783936402812e-48,
+   "p_holm": 3.851948755481968e-47
+  },
+  {
+   "metric": "CM per user net of refunds",
+   "free": 318.8917332922552,
+   "control": 327.6644106114248,
+   "diff": -8.772677319169588,
+   "lo": -14.993774162126599,
+   "hi": -2.7136627916895306,
+   "p": 0.005892738344209293,
+   "p_holm": 0.02357095337683717
+  },
+  {
+   "metric": "Night AOV (orderers only)",
+   "free": 475.53594071346964,
+   "control": 474.54272205460296,
+   "diff": 0.9932186588666809,
+   "lo": -4.220242928531137,
+   "hi": 6.30376972047453,
+   "p": 0.7111521122817666,
+   "p_holm": 0.8255100917708289
+  },
+  {
+   "metric": "Night CM per night order",
+   "free": 37.25838391519614,
+   "control": 61.98528149238354,
+   "diff": -24.7268975771874,
+   "lo": -25.872125202924252,
+   "hi": -23.54424683885729,
+   "p": 0.0,
+   "p_holm": 0
+  }
+ ],
+ "cuped": {
+  "diff": -6.260255439295463,
+  "lo": -11.587453915843533,
+  "hi": -0.9330569627473935,
+  "variance_reduction": 0.2866634404288204
+ },
+ "weekly": [
+  {
+   "week": 9,
+   "metric": "orders",
+   "control": 0.07937039517749497,
+   "diff": 0.029028505192208315,
+   "lo": 0.022236467748224104,
+   "hi": 0.035820542636192526,
+   "lift_pct": 36.57346687929706
+  },
+  {
+   "week": 9,
+   "metric": "cm",
+   "control": 4.737848894842599,
+   "diff": -0.7677057817513102,
+   "lo": -1.203669808388667,
+   "hi": -0.33174175511395343,
+   "lift_pct": -16.20367805708196
+  },
+  {
+   "week": 10,
+   "metric": "orders",
+   "control": 0.07889197206008994,
+   "diff": 0.021449292514751278,
+   "lo": 0.014909061688057577,
+   "hi": 0.02798952334144498,
+   "lift_pct": 27.188181451990978
+  },
+  {
+   "week": 10,
+   "metric": "cm",
+   "control": 5.012359276624247,
+   "diff": -1.1767103999534725,
+   "lo": -1.6138217404076123,
+   "hi": -0.7395990594993326,
+   "lift_pct": -23.47617828277406
+  },
+  {
+   "week": 11,
+   "metric": "orders",
+   "control": 0.08511147258635537,
+   "diff": 0.010253016938718093,
+   "lo": 0.00365191158824401,
+   "hi": 0.016854122289192176,
+   "lift_pct": 12.046574483028982
+  },
+  {
+   "week": 11,
+   "metric": "cm",
+   "control": 5.2623601569227825,
+   "diff": -1.755530391068199,
+   "lo": -2.186004357847786,
+   "hi": -1.325056424288612,
+   "lift_pct": -33.36013383194135
+  },
+  {
+   "week": 12,
+   "metric": "orders",
+   "control": 0.07903549899531145,
+   "diff": 0.011399613337611095,
+   "lo": 0.005114044259490108,
+   "hi": 0.01768518241573208,
+   "lift_pct": 14.423409078858782
+  },
+  {
+   "week": 12,
+   "metric": "cm",
+   "control": 4.867079552195962,
+   "diff": -1.4989625837629355,
+   "lo": -1.9161973130887962,
+   "hi": -1.0817278544370748,
+   "lift_pct": -30.797988150545496
+  },
+  {
+   "week": 13,
+   "metric": "orders",
+   "control": 0.08013587216534303,
+   "diff": 0.008166336574821922,
+   "lo": 0.0018535520100823105,
+   "hi": 0.014479121139561534,
+   "lift_pct": 10.1906129604136
+  },
+  {
+   "week": 13,
+   "metric": "cm",
+   "control": 4.964056501770165,
+   "diff": -1.6503757737390727,
+   "lo": -2.0764171352502836,
+   "hi": -1.224334412227862,
+   "lift_pct": -33.24651468311359
+  },
+  {
+   "week": 14,
+   "metric": "orders",
+   "control": 0.08147545689407712,
+   "diff": 0.010191999736883159,
+   "lo": 0.0038111785136441803,
+   "hi": 0.016572820960122137,
+   "lift_pct": 12.50928822667832
+  },
+  {
+   "week": 14,
+   "metric": "cm",
+   "control": 5.0971607214620605,
+   "diff": -1.626887529690328,
+   "lo": -2.057797245146963,
+   "hi": -1.195977814233693,
+   "lift_pct": -31.91752464936351
+  },
+  {
+   "week": 15,
+   "metric": "orders",
+   "control": 0.08185819538800115,
+   "diff": 0.006112228348845936,
+   "lo": -0.0003055919758819291,
+   "hi": 0.0125300486735738,
+   "lift_pct": 7.4668496170413645
+  },
+  {
+   "week": 15,
+   "metric": "cm",
+   "control": 5.0490213759448865,
+   "diff": -1.8313829647210742,
+   "lo": -2.254671997118445,
+   "hi": -1.4080939323237038,
+   "lift_pct": -36.27203824975577
+  },
+  {
+   "week": 16,
+   "metric": "orders",
+   "control": 0.08425031097502632,
+   "diff": -2.4317989909247717e-05,
+   "lo": -0.006316676041300683,
+   "hi": 0.006268040061482187,
+   "lift_pct": -0.028863976438563074
+  },
+  {
+   "week": 16,
+   "metric": "cm",
+   "control": 5.308553392019903,
+   "diff": -2.1698312572203955,
+   "lo": -2.594910056072943,
+   "hi": -1.7447524583678482,
+   "lift_pct": -40.8742475960061
+  }
+ ],
+ "scenarios": [
+  {
+   "arm": "control",
+   "level": "city",
+   "name": "Bengaluru",
+   "stores": 4,
+   "orders_per_store_night": 42.43912065831021,
+   "breakeven_orders": 37.19835883027351,
+   "pnl_per_store_night": 324.0398927136157,
+   "lo": 166.69971592132333,
+   "hi": 471.10754413453196
+  },
+  {
+   "arm": "control",
+   "level": "city",
+   "name": "Gurugram",
+   "stores": 4,
+   "orders_per_store_night": 21.39448378145632,
+   "breakeven_orders": 37.65648803866216,
+   "pnl_per_store_night": -993.2580476748637,
+   "lo": -1102.3655670809014,
+   "hi": -877.1631621674958
+  },
+  {
+   "arm": "control",
+   "level": "city",
+   "name": "Hyderabad",
+   "stores": 4,
+   "orders_per_store_night": 21.58286288393455,
+   "breakeven_orders": 36.34773817663671,
+   "pnl_per_store_night": -934.2868325997515,
+   "lo": -1051.5232055843937,
+   "hi": -824.7587732633242
+  },
+  {
+   "arm": "control",
+   "level": "city",
+   "name": "Mumbai",
+   "stores": 4,
+   "orders_per_store_night": 36.482752846617544,
+   "breakeven_orders": 37.13729831850725,
+   "pnl_per_store_night": -40.53753647976282,
+   "lo": -191.07887957791127,
+   "hi": 105.48174078736429
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SBEN00",
+   "stores": 1,
+   "orders_per_store_night": 43.63218830733901,
+   "breakeven_orders": 38.31147793742422,
+   "pnl_per_store_night": 319.42473925940067,
+   "lo": 103.87325214094335,
+   "hi": 563.0056471270686
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SBEN01",
+   "stores": 1,
+   "orders_per_store_night": 42.62749976078844,
+   "breakeven_orders": 36.278737426328526,
+   "pnl_per_store_night": 402.4989402927945,
+   "lo": 188.4594740933885,
+   "hi": 629.618779303416
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SBEN02",
+   "stores": 1,
+   "orders_per_store_night": 41.407520811405604,
+   "breakeven_orders": 37.07518168815569,
+   "pnl_per_store_night": 268.7614606257771,
+   "lo": 38.65354116830895,
+   "hi": 502.55667155056926
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SBEN03",
+   "stores": 1,
+   "orders_per_store_night": 42.08927375370778,
+   "breakeven_orders": 37.15458823688904,
+   "pnl_per_store_night": 305.47443067649056,
+   "lo": 79.81110228686248,
+   "hi": 531.1273779423018
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SGUR00",
+   "stores": 1,
+   "orders_per_store_night": 21.170222945172707,
+   "breakeven_orders": 39.260469316236254,
+   "pnl_per_store_night": -1059.7827121806529,
+   "lo": -1209.8254394316334,
+   "hi": -908.1491772318439
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SGUR01",
+   "stores": 1,
+   "orders_per_store_night": 21.421395081810353,
+   "breakeven_orders": 36.97297217303338,
+   "pnl_per_store_night": -967.4263443689599,
+   "lo": -1107.5262462324179,
+   "hi": -799.2698666395561
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SGUR02",
+   "stores": 1,
+   "orders_per_store_night": 21.708448952253374,
+   "breakeven_orders": 36.399471335804776,
+   "pnl_per_store_night": -928.2923691512774,
+   "lo": -1106.0629345875993,
+   "hi": -738.8242187350495
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SGUR03",
+   "stores": 1,
+   "orders_per_store_night": 21.277868146588844,
+   "breakeven_orders": 38.16005515103024,
+   "pnl_per_store_night": -1017.5307649985646,
+   "lo": -1182.0075409649794,
+   "hi": -856.1862125035882
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SHYD00",
+   "stores": 1,
+   "orders_per_store_night": 23.03607310305234,
+   "breakeven_orders": 37.84793203292664,
+   "pnl_per_store_night": -900.109298153287,
+   "lo": -1044.3316443402546,
+   "hi": -740.393514795235
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SHYD01",
+   "stores": 1,
+   "orders_per_store_night": 21.493158549421107,
+   "breakeven_orders": 36.500016322610186,
+   "pnl_per_store_night": -945.6371902210315,
+   "lo": -1097.9640006339107,
+   "hi": -801.976221294613
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SHYD02",
+   "stores": 1,
+   "orders_per_store_night": 21.098459477561956,
+   "breakeven_orders": 36.62378131280495,
+   "pnl_per_store_night": -975.0014591905081,
+   "lo": -1143.9028603722134,
+   "hi": -779.2911940842982
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SHYD03",
+   "stores": 1,
+   "orders_per_store_night": 20.703760405702802,
+   "breakeven_orders": 34.41646985577302,
+   "pnl_per_store_night": -916.3993828341786,
+   "lo": -1080.6376164960293,
+   "hi": -747.6666668859439
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SMUM00",
+   "stores": 1,
+   "orders_per_store_night": 34.98469046024304,
+   "breakeven_orders": 36.405684453216175,
+   "pnl_per_store_night": -89.77406229068993,
+   "lo": -303.6135637139985,
+   "hi": 113.11488009520644
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SMUM01",
+   "stores": 1,
+   "orders_per_store_night": 36.88642235192805,
+   "breakeven_orders": 37.79248391954105,
+   "pnl_per_store_night": -55.14169457468188,
+   "lo": -245.77698844608176,
+   "hi": 158.6643927016553
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SMUM02",
+   "stores": 1,
+   "orders_per_store_night": 37.28112142378719,
+   "breakeven_orders": 36.99937104320625,
+   "pnl_per_store_night": 17.514510573150346,
+   "lo": -194.17674642378688,
+   "hi": 228.4351280379865
+  },
+  {
+   "arm": "control",
+   "level": "store",
+   "name": "SMUM03",
+   "stores": 1,
+   "orders_per_store_night": 36.778777150511914,
+   "breakeven_orders": 37.342962743619076,
+   "pnl_per_store_night": -34.74889962683028,
+   "lo": -269.33453921873524,
+   "hi": 192.55824329011602
+  },
+  {
+   "arm": "free_delivery",
+   "level": "city",
+   "name": "Bengaluru",
+   "stores": 4,
+   "orders_per_store_night": 47.4482178405536,
+   "breakeven_orders": 59.94094382174365,
+   "pnl_per_store_night": -479.35964842639123,
+   "lo": -596.7677356710351,
+   "hi": -371.9885575350745
+  },
+  {
+   "arm": "free_delivery",
+   "level": "city",
+   "name": "Gurugram",
+   "stores": 4,
+   "orders_per_store_night": 25.363778557209212,
+   "breakeven_orders": 63.02765085896082,
+   "pnl_per_store_night": -1374.4270191487344,
+   "lo": -1451.187536614845,
+   "hi": -1287.9719246048205
+  },
+  {
+   "arm": "free_delivery",
+   "level": "city",
+   "name": "Hyderabad",
+   "stores": 4,
+   "orders_per_store_night": 23.59524599488103,
+   "breakeven_orders": 61.64584963434406,
+   "pnl_per_store_night": -1419.6639171959428,
+   "lo": -1494.9357654457767,
+   "hi": -1341.911164357996
+  },
+  {
+   "arm": "free_delivery",
+   "level": "city",
+   "name": "Mumbai",
+   "stores": 4,
+   "orders_per_store_night": 43.60010427528675,
+   "breakeven_orders": 63.07337714930619,
+   "pnl_per_store_night": -710.1019421272158,
+   "lo": -814.865312425941,
+   "hi": -587.280551251896
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SBEN00",
+   "stores": 1,
+   "orders_per_store_night": 46.24845956962746,
+   "breakeven_orders": 60.03118419701093,
+   "pnl_per_store_night": -528.0633235377759,
+   "lo": -703.9668550336523,
+   "hi": -337.5485693549151
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SBEN01",
+   "stores": 1,
+   "orders_per_store_night": 49.767750497677504,
+   "breakeven_orders": 59.49766315167407,
+   "pnl_per_store_night": -376.12904303725486,
+   "lo": -557.9864890629444,
+   "hi": -186.0580705517109
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SBEN02",
+   "stores": 1,
+   "orders_per_store_night": 47.634846904919904,
+   "breakeven_orders": 61.20576881807407,
+   "pnl_per_store_night": -509.9702365153098,
+   "lo": -680.2167001611526,
+   "hi": -319.49335772348104
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SBEN03",
+   "stores": 1,
+   "orders_per_store_night": 46.14181438998957,
+   "breakeven_orders": 59.06648574998179,
+   "pnl_per_store_night": -503.27599061522415,
+   "lo": -690.214638472841,
+   "hi": -321.37048316191135
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SGUR00",
+   "stores": 1,
+   "orders_per_store_night": 24.13735899137359,
+   "breakeven_orders": 58.23036529093485,
+   "pnl_per_store_night": -1346.6155346478338,
+   "lo": -1474.0169811712012,
+   "hi": -1209.9267230898663
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SGUR01",
+   "stores": 1,
+   "orders_per_store_night": 26.412456156981705,
+   "breakeven_orders": 70.54211888744119,
+   "pnl_per_store_night": -1438.8315219452081,
+   "lo": -1557.4502142975637,
+   "hi": -1314.6603740875912
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SGUR02",
+   "stores": 1,
+   "orders_per_store_night": 24.990520428476632,
+   "breakeven_orders": 61.393697922669475,
+   "pnl_per_store_night": -1363.7769196132335,
+   "lo": -1488.3410695326572,
+   "hi": -1233.47609601621
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SGUR03",
+   "stores": 1,
+   "orders_per_store_night": 25.91477865200493,
+   "breakeven_orders": 62.64108768330364,
+   "pnl_per_store_night": -1348.4841003886622,
+   "lo": -1468.7512346549438,
+   "hi": -1205.2110493885677
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SHYD00",
+   "stores": 1,
+   "orders_per_store_night": 21.968907005403356,
+   "breakeven_orders": 64.6899916245257,
+   "pnl_per_store_night": -1518.9133922646697,
+   "lo": -1628.5858042823966,
+   "hi": -1405.608425028439
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SHYD01",
+   "stores": 1,
+   "orders_per_store_night": 23.604133093184185,
+   "breakeven_orders": 61.12551443972607,
+   "pnl_per_store_night": -1411.8355957910703,
+   "lo": -1537.8297068442507,
+   "hi": -1279.2497109915635
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SHYD02",
+   "stores": 1,
+   "orders_per_store_night": 23.177552374632665,
+   "breakeven_orders": 60.33976712873613,
+   "pnl_per_store_night": -1416.5300597213004,
+   "lo": -1549.8123410986823,
+   "hi": -1283.3461243956774
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SHYD03",
+   "stores": 1,
+   "orders_per_store_night": 25.630391506303916,
+   "breakeven_orders": 60.85946482704979,
+   "pnl_per_store_night": -1331.3766210067304,
+   "lo": -1469.1591430467342,
+   "hi": -1187.015759491421
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SMUM00",
+   "stores": 1,
+   "orders_per_store_night": 42.444781495876384,
+   "breakeven_orders": 60.529283287881185,
+   "pnl_per_store_night": -687.1773770025595,
+   "lo": -843.4292467887954,
+   "hi": -505.49820296947587
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SMUM01",
+   "stores": 1,
+   "orders_per_store_night": 43.36903971940468,
+   "breakeven_orders": 63.41592563824152,
+   "pnl_per_store_night": -727.070324201346,
+   "lo": -892.415449687174,
+   "hi": -550.2403048867188
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SMUM02",
+   "stores": 1,
+   "orders_per_store_night": 45.21755616646128,
+   "breakeven_orders": 58.8958013212227,
+   "pnl_per_store_night": -534.163100767845,
+   "lo": -704.1118432434355,
+   "hi": -319.01332413024943
+  },
+  {
+   "arm": "free_delivery",
+   "level": "store",
+   "name": "SMUM03",
+   "stores": 1,
+   "orders_per_store_night": 43.36903971940468,
+   "breakeven_orders": 70.84415941157842,
+   "pnl_per_store_night": -891.9969665371125,
+   "lo": -1039.8127342639111,
+   "hi": -748.4321220613328
+  }
+ ],
+ "observed_night_pnl": -631513.4295999999,
+ "did": {
+  "groups": {
+   "False": {
+    "pre": 3.399128118188423,
+    "post": 3.437303221118915
+   },
+   "True": {
+    "pre": 3.4539473684210527,
+    "post": 3.4391168599464765
+   }
+  },
+  "estimate": -0.05300561140506792,
+  "lo": -0.11406921526768163,
+  "hi": 0.008057992457545786
+ },
+ "forecast": {
+  "model": "overall mean, last 4 weeks",
+  "mape": {
+   "same day last week": 3.9121208305246236,
+   "weekday mean, last 4 weeks": 3.6965893656227147,
+   "overall mean, last 4 weeks": 3.4831607318464948
+  },
+  "weeks": [
+   {
+    "week_start": "2026-11-23",
+    "orders": 3570.0,
+    "lo": 3453.9779583275395,
+    "hi": 3686.0220416724605
+   },
+   {
+    "week_start": "2026-11-30",
+    "orders": 3570.0,
+    "lo": 3453.9779583275395,
+    "hi": 3686.0220416724605
+   },
+   {
+    "week_start": "2026-12-07",
+    "orders": 3570.0,
+    "lo": 3453.9779583275395,
+    "hi": 3686.0220416724605
+   },
+   {
+    "week_start": "2026-12-14",
+    "orders": 3570.0,
+    "lo": 3453.9779583275395,
+    "hi": 3686.0220416724605
+   }
+  ]
+ },
+ "periods": [
+  {
+   "period": "weeks 9-10",
+   "metric": "night orders per user",
+   "diff": 0.05047779770695959,
+   "lo": 0.0399235207345097,
+   "hi": 0.061032074679409486,
+   "lift_pct": 31.895009905407175
+  },
+  {
+   "period": "weeks 9-10",
+   "metric": "CM per assigned user",
+   "diff": -1.234175890890839,
+   "lo": -3.6513345168233213,
+   "hi": 1.1829827350416435,
+   "lift_pct": -1.3242960081236472
+  },
+  {
+   "period": "weeks 13-16",
+   "metric": "night orders per user",
+   "diff": 0.024446246670641825,
+   "lo": 0.008000035423320402,
+   "hi": 0.04089245791796325,
+   "lift_pct": 7.459495589923438
+  },
+  {
+   "period": "weeks 13-16",
+   "metric": "CM per assigned user",
+   "diff": -4.480108187467209,
+   "lo": -8.255056796250017,
+   "hi": -0.7051595786844027,
+   "lift_pct": -2.4154669063129424
+  }
+ ],
+ "adjusted": {
+  "diff": -6.3017740626919165,
+  "lo": -11.629429927673296,
+  "hi": -0.9741181977105366
+ },
+ "forecast_no_free": 3441.0582719357
+}

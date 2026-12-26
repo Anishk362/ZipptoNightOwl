@@ -31,4 +31,9 @@ Every step reports rows before and after. The totals must reconcile.
 - Night delivery: keep if night margin per order >= 0; if negative, check city and hour for a positive subset before recommending a stop.
 
 ## Changes after seeing the data
-(none yet)
+- Refund rows use `<order_id>-R`, so they are joined after removing the suffix.
+- Test orders: the data has an `is_test` flag (one customer, GMV Rs 1).
+- Primary metric read as all orders since launch (night and day). Fixed this after seeing group-level order counts and night margins. Night-only margin per user is also reported and points the same way.
+- Refunds: the cost sheet's net revenue leaves them out, so Q6 does too. Because this changes the city result, three treatments are reported.
+- City and store scenario (everyone pays Rs 25) added after seeing that night margin was negative. It is exploratory.
+- No hour subset is proposed: night store cost is charged per night, not per hour.
