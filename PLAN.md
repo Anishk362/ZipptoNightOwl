@@ -37,3 +37,11 @@ Every step reports rows before and after. The totals must reconcile.
 - Refunds: the cost sheet's net revenue leaves them out, so Q6 does too. Because this changes the city result, three treatments are reported.
 - City and store scenario (everyone pays Rs 25) added after seeing that night margin was negative. It is exploratory.
 - No hour subset is proposed: night store cost is charged per night, not per hour.
+- Guardrails by group (on-time, refunds) and the city-level experiment effect added after the main result. Exploratory.
+
+## Habit test (added 26 Dec, after the main results)
+The first plan missed the brief's second claim: that nights build a habit. Definitions were written before these queries were run.
+- Cohort: customers with a night order in weeks 9-10. Outcomes only from later weeks.
+- Persistence: ordered at night again in weeks 13-16, against everyone else.
+- Moved or extra: change in day orders and in all orders per week, against everyone else.
+- Free delivery: night-active, any-active and day orders in weeks 13-16, by randomised group.

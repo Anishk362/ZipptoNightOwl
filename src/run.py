@@ -11,6 +11,11 @@ def questions(con):
     parts = re.split(r"^-- (Q\d+)\n", open("sql/02_questions.sql").read(), flags=re.M)[1:]
     return {q: (sql.strip(), con.sql(sql.strip().rstrip(";")).df()) for q, sql in zip(parts[::2], parts[1::2])}
 
+def figures(con):
+    """First row of every labelled query in sql/03_report_checks.sql."""
+    parts = re.split(r"^-- (\w+)\n", open("sql/03_report_checks.sql").read(), flags=re.M)[1:]
+    return {name: con.sql(q.strip().rstrip(";")).fetchall()[0] for name, q in zip(parts[::2], parts[1::2])}
+
 if __name__ == "__main__":
     con = load()
     os.makedirs("results", exist_ok=True); os.makedirs("app_data", exist_ok=True)

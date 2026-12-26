@@ -104,14 +104,6 @@ for arm in ["control", "free_delivery"]:
 R["scenarios"] = scen
 R["observed_night_pnl"] = night.cm.sum()
 
-# Bonus 1: do night users order more by day? Difference-in-differences vs non night users
-u["night_user"] = u.converted == 1
-did = {str(k): {"pre": g.pre_orders.mean(), "post": g.day_orders.mean()} for k, g in u.groupby("night_user")}
-ch = u.day_orders - u.pre_orders
-x, y = ch[u.night_user], ch[~u.night_user]
-d, se = x.mean() - y.mean(), np.sqrt(x.var() / len(x) + y.var() / len(y))
-R["did"] = {"groups": did, "estimate": d, "lo": d - 1.96 * se, "hi": d + 1.96 * se}
-
 # Bonus 2: 4-week night demand forecast, model picked on a 14-day holdout
 daily = night.groupby(night.ts.dt.normalize()).size().asfreq("D", fill_value=0)
 def weekday_mean(tr, idx, k=4):
@@ -148,4 +140,27 @@ se = np.sqrt(np.linalg.inv(X.T @ X)[1, 1] * (e @ e) / (len(u) - X.shape[1]))
 R["adjusted"] = {"diff": beta[1], "lo": beta[1] - 1.96 * se, "hi": beta[1] + 1.96 * se}
 late_control = night[(night.week >= 13) & (night.grp == "control")]
 R["forecast_no_free"] = len(late_control) / 4 / (u.grp == "control").sum() * len(u)
+
+# Guardrails: did free delivery change service or refunds? Ratio of user-level sums, delta-method CI
+def arm_ratio(df, num, den):
+    out = {}
+    for arm, g in df.groupby("grp"):
+        x = g.groupby("customer_id")[[num, den]].sum()
+        r = x[num].sum() / x[den].sum()
+        e = x[num] - r * x[den]
+        out[arm] = (r, e.var() / len(x) / x[den].mean() ** 2)
+    d = out["free_delivery"][0] - out["control"][0]
+    se = np.sqrt(out["free_delivery"][1] + out["control"][1])
+    return {"free": out["free_delivery"][0], "control": out["control"][0], "diff": d, "lo": d - 1.96 * se, "hi": d + 1.96 * se}
+g = post.assign(one=1, ot=post.on_time.astype(int))
+R["guardrails"] = [{"metric": f"{label}: {name}", **arm_ratio(part, num, den)}
+                   for label, part in [("Night", g[g.night]), ("All orders", g)]
+                   for name, num, den in [("on-time rate", "ot", "one"), ("refunded share of GMV", "refund", "gmv")]]
+
+# Exploratory: effect of free delivery on margin per assigned user, by city
+R["city_effect"] = []
+for city, ids in u.groupby("city"):
+    x, y = ids.cm[ids.grp == "free_delivery"], ids.cm[ids.grp == "control"]
+    d, se = x.mean() - y.mean(), np.sqrt(x.var() / len(x) + y.var() / len(y))
+    R["city_effect"].append({"city": city, "diff": d, "lo": d - 1.96 * se, "hi": d + 1.96 * se})
 json.dump(R, open("results/analysis.json", "w"), indent=1, default=float)

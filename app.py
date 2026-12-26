@@ -7,9 +7,10 @@ st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 
 @st.cache_data
 def load():
-    return add_bands(pd.read_parquet("app_data/orders.parquet")), json.load(open("results/analysis.json"))
+    return (add_bands(pd.read_parquet("app_data/orders.parquet")), json.load(open("results/analysis.json")),
+            json.load(open("results/habit.json")))
 
-df, R = load()
+df, R, H = load()
 st.title("Zippto Night Owl")
 tab_explore, tab_decision = st.tabs(["Explore", "Night decision"])
 
@@ -60,6 +61,8 @@ with tab_decision:
     st.bar_chart(part, x="name", y="pnl_per_store_night")
     st.dataframe(part[["name", "orders_per_store_night", "breakeven_orders", "pnl_per_store_night", "lo", "hi"]]
                  .round(1), hide_index=True)
+    st.subheader("Do night orders replace day orders? Orders per week, launch in week 9")
+    st.bar_chart(pd.DataFrame(H["weekly"]), x="week", y=["day", "night"])
     st.subheader("Free delivery lift in night orders, by week (%)")
     w = pd.DataFrame(R["weekly"])
     st.line_chart(w[w.metric == "orders"], x="week", y="lift_pct")

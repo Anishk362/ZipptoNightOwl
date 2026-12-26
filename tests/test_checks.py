@@ -93,3 +93,11 @@ def test_figures_typed_in_report(con):
     assert got.keys() == expected.keys()
     for name, value in expected.items():
         assert got[name] == pytest.approx(value, abs=0.001), name
+
+def test_habit_persistence_matches_pandas(clean):
+    night = clean[clean.ts.dt.hour < 4]
+    early = set(night[(night.ts >= "2026-09-28") & (night.ts < "2026-10-12")].customer_id)
+    late = set(night[night.ts >= "2026-10-26"].customer_id)
+    habit = json.load(open("results/habit.json"))
+    assert habit["early_users"] == len(early)
+    assert habit["persistence"]["a"] == pytest.approx(len(early & late) / len(early), abs=1e-6)
