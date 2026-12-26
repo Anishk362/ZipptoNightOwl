@@ -3,7 +3,7 @@
 India AI Open, Round 2, Data Analyst (Build). Should Zippto keep night delivery, and does free delivery pay?
 
 - Report with CFO memo and the 12 answers: [report.pdf](report.pdf)
-- Live dashboard: ADD LINK AFTER DEPLOY
+- Live dashboard: https://zipptonightowl-anish.streamlit.app/
 - Analysis plan and later changes: [PLAN.md](PLAN.md)
 - AI use: [AI_LOG.md](AI_LOG.md)
 
